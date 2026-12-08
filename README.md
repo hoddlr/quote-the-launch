@@ -1,6 +1,6 @@
 # Quote the Launch: Most Engaging Post Wins
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-magenta)](https://make.fun/c/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21)
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-magenta)](https://make.fun/bounty/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21)
 [![GitHub](https://img.shields.io/badge/GitHub-hoddlr%2Fquote--the--launch-blue)](https://github.com/hoddlr/quote-the-launch)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -36,7 +36,7 @@ mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
 
 ## Competition
 
-- Bounty: [Quote the Launch: Most Engaging Post Wins](https://make.fun/c/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21)
+- Bounty: [Quote the Launch: Most Engaging Post Wins](https://make.fun/bounty/u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21)
 - Opens 8 Dec 2026 08:05 WIB, entries close 9 Dec 2026 08:10 WIB
 - Sponsor: Trần Mạnh Tân (`u-anhtan7d123`)
 - Score: likes + reposts + quotes; views and replies do not count
